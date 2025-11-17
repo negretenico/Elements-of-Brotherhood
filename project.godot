@@ -11,9 +11,18 @@ config_version=5
 [application]
 
 config/name="Elements of Brotherhood"
+run/main_scene="uid://clc6wa165a3c1"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/fff/plugin.cfg")
+enabled=PackedStringArray()
+
+[layer_names]
+
+2d_physics/layer_1="Game"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
