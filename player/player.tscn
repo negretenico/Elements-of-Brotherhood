@@ -1,4 +1,4 @@
-[gd_scene load_steps=40 format=3 uid="uid://c2ovo3u86soh0"]
+[gd_scene load_steps=44 format=3 uid="uid://c2ovo3u86soh0"]
 
 [ext_resource type="Texture2D" uid="uid://dsf7qt7livjuk" path="res://assets/Warrior/SpriteSheet/Warrior_Sheet-Effect.png" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://bjevr2tl5rr26" path="res://player/base_player.gd" id="1_rkbax"]
@@ -58,6 +58,22 @@ atlas = ExtResource("3_g1dw6")
 region = Rect2(0, 484, 69, 44)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_65viv"]
+atlas = ExtResource("3_g1dw6")
+region = Rect2(69, 484, 69, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r7pn3"]
+atlas = ExtResource("3_g1dw6")
+region = Rect2(276, 440, 69, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b8hi5"]
+atlas = ExtResource("3_g1dw6")
+region = Rect2(345, 440, 69, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2uvqg"]
+atlas = ExtResource("3_g1dw6")
+region = Rect2(0, 484, 69, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1s1yo"]
 atlas = ExtResource("3_g1dw6")
 region = Rect2(69, 484, 69, 44)
 
@@ -190,6 +206,23 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_r7pn3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b8hi5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2uvqg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1s1yo")
+}],
+"loop": true,
+"name": &"crouch_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_yllr7")
 }, {
 "duration": 1.0,
@@ -276,9 +309,8 @@ stats = SubResource("Resource_qjkh3")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 position = Vector2(8, -20)
 sprite_frames = SubResource("SpriteFrames_smehm")
-animation = &"crouch"
+animation = &"crouch_idle"
 autoplay = "idle"
-frame_progress = 0.025132848
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(1, -15.5)
